@@ -7,4 +7,5 @@ The alignment depends on where you put the <:>. Here are 4 use cases.
 2 specific cases which are the most important for me:
 
 Right Align:  |----------:|, colon (Or :) is on the right side
+
 Center Align: |:---------:|, colon is on the both side side
